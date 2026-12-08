@@ -47,13 +47,13 @@ global.perf = {
 
 // ===== IDENTITAS BOT (WAJIB DIISI) =====
 // Nomor pakai kode negara, tanpa + atau spasi. Contoh: 628123456789
-global.owners = [] // Nomor owner (boleh lebih dari satu)
-global.ownername = 'ImYanXian' // Nama owner
-global.nomorbot = '' // Nomor yang dipakai bot
+global.owners = [6288212949095] // Nomor owner (boleh lebih dari satu)
+global.ownername = 'pais' // Nama owner
+global.nomorbot = '62887435190192' // Nomor yang dipakai bot
 global.namebot = "Kaguya MD" // Nama bot
-global.creator = "YannRzy Official" // Nama kreator di menu
+global.creator = "pais" // Nama kreator di menu
 global.versi = "10.0" // Versi bot
-global.paircode = "YANNRZYY" // Kode pairing custom, 8 huruf/angka
+global.paircode = "PAIZTZYY" // Kode pairing custom, 8 huruf/angka
 global.saluran = {
 name: "Kaguya MD | YannRzy Ch.",
 id: "120363290012666602@newsletter"
