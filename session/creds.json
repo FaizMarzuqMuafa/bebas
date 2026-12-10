@@ -2,52 +2,52 @@
   "noiseKey": {
     "private": {
       "type": "Buffer",
-      "data": "kJvD5DNQIFwhQqX2zgkVQka3d2sib2HYqrdX2BocgUQ="
+      "data": "WKoeSFMD8idp9aoYVMDFohV+gzsHidae85in8V2DpWE="
     },
     "public": {
       "type": "Buffer",
-      "data": "hMNVju6RkAKlQb/GwJs/cB86UtyJBXelSWCWhdMzFh0="
+      "data": "t2bEbyyozKsETqsK5Lf+Odc8lK4T7ta75M7eA8Ze2xw="
     }
   },
   "pairingEphemeralKeyPair": {
     "private": {
       "type": "Buffer",
-      "data": "GIr66DeAhP97ZlUi1pN6XFYL7ruF+KVQQcMpyM+6u3A="
+      "data": "eC13/EuB0UxSnqMHRGWLCaOIltY6idq9HICtNAc0UlY="
     },
     "public": {
       "type": "Buffer",
-      "data": "GZIYe+lYG7z5ZmR5U2VyTJOWq671hnZAT2TdgYcDfkw="
+      "data": "OuuG6e+17Ca/nGVePDDFjiZXiudFoiBdHRmmMOgPAXA="
     }
   },
   "signedIdentityKey": {
     "private": {
       "type": "Buffer",
-      "data": "sMhyf56uKPGzPVuHtON5euWsHD5n6aDQ6e0wpxlScl4="
+      "data": "qGfkXLJPPCXrASeotTIh0StpXHBbjIgXFaveciqmWXw="
     },
     "public": {
       "type": "Buffer",
-      "data": "yy/JXr7GD6Vw2uLnRGpWS06xpuBzLi4SEzi++cyUCXE="
+      "data": "DONOhiXU87Gv5xC3rimnbpxsmP8q9o3uHnM0ThrqD0E="
     }
   },
   "signedPreKey": {
     "keyPair": {
       "private": {
         "type": "Buffer",
-        "data": "qCh8ovL5XUAv1SXE99X3DzAKtJcGolyaXoi+qq3n2V4="
+        "data": "IEZ3LsRpT/CLyatj1SS2ZJZzlkaWs6SBk2LnRV+fbUc="
       },
       "public": {
         "type": "Buffer",
-        "data": "ET4UIlVKyx8Cp1ePCK744z2yfXiHd222KL46jmFV+W8="
+        "data": "XHC3hIigUvPvF/y6rOD+ooMw0aks2HJQ7G4fCti5Uw4="
       }
     },
     "signature": {
       "type": "Buffer",
-      "data": "zELp5Fc+gnJS273hh+nk1yPZ6BC2zRgYSKj/kGUESc840mKoivgqNuFxbfW7Q9nsDL/m/HTEwS9ZFo2Tv1V5jw=="
+      "data": "JBUr/SSMDPaiEj0en0trSvbAIyZHHeHZ2x0K4hXEHA9LKbl9WrCnwe4M7Gsoln1ddga/midMXxx2q89wramCAA=="
     },
     "keyId": 1
   },
-  "registrationId": 159,
-  "advSecretKey": "Y8VrheFqKjUWRSlPO1TbDyMQ7efVpOCh3upvlhs6ZVg=",
+  "registrationId": 140,
+  "advSecretKey": "xi2lyrTgG3VsAvZxp0dBoCBYRwUuScr8QVS0jT3z+AU=",
   "processedHistoryMessages": [],
   "nextPreKeyId": 1,
   "firstUnuploadedPreKeyId": 1,
@@ -55,5 +55,10 @@
   "accountSettings": {
     "unarchiveChats": false
   },
-  "registered": false
+  "registered": false,
+  "pairingCode": "PAIZTZYY",
+  "me": {
+    "id": "62887435190192@s.whatsapp.net",
+    "name": "~"
+  }
 }
