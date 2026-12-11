@@ -2,52 +2,52 @@
   "noiseKey": {
     "private": {
       "type": "Buffer",
-      "data": "yLWVztCbf4WEEBjexXhk4zcwHKfXmV8w/CySTuKmTk4="
+      "data": "iOsmaEAH5Z44oqV5NxBse9KY4r+mcw0EUMYQubSp6EQ="
     },
     "public": {
       "type": "Buffer",
-      "data": "VutRde8lI1fr+DyYti4M8ML9QYT5bFvGMGZbKTb5oXc="
+      "data": "MpG9YD714u3bUcB76tXLzX3UB3OkZL/tzN8LCh0xyn8="
     }
   },
   "pairingEphemeralKeyPair": {
     "private": {
       "type": "Buffer",
-      "data": "OBJs0+0CZbTURnAdKC9B15WPe8unATm4Bpk5jH8K1EA="
+      "data": "OJgs+pdnXQJ046bqnUj0m1SqtVO91P6PC/RPZn1+fXg="
     },
     "public": {
       "type": "Buffer",
-      "data": "FDfrtuHAIMYbN+S6W9Bn9BdbTkagZ9cnwTsi3Si5EQg="
+      "data": "WJlTxReFFIi13OYRbWiXdenCO5/4gN8RLR3ycElIQkI="
     }
   },
   "signedIdentityKey": {
     "private": {
       "type": "Buffer",
-      "data": "MMwqyHxKzdBp1SzIzZwJ26ngcRL3QG6E1gix572JU3A="
+      "data": "AMDEJwREIk+es+WvQJWu2b8OzW/iNQxDj8xswi8lOG0="
     },
     "public": {
       "type": "Buffer",
-      "data": "SIFxiOe4F0QMQYCwfJAQc6lJa18pBJfrReGLhe4mrUo="
+      "data": "06GroWme9UQBJbgbmBQoDKPc/fHNoWTWv1SKWV0/ejM="
     }
   },
   "signedPreKey": {
     "keyPair": {
       "private": {
         "type": "Buffer",
-        "data": "6KqUWfrvXVMurQRQXqm7C8eyn8gSQ2tHFgjrQKlSIUg="
+        "data": "SNZiYq0UK0UwwI01jvNSQ9eU5gFa9MFCdWBmK3DK3Uw="
       },
       "public": {
         "type": "Buffer",
-        "data": "Qz1ae6KtvFNez/Cn/8lYUUXoiS0XuXBj7Tp8KCWqFVs="
+        "data": "qvfUzWa3+ZrJF56HdU8/dqG+bhU3Qfgz5Rk/i88x1kU="
       }
     },
     "signature": {
       "type": "Buffer",
-      "data": "LhGVt/8eKy1DvNoW+8jSPYt6rgHl4K7z0lRf79PazpFFB5G8ZHs2MRGqE1z3WygHFjqQFUrpPKDWc3nQo+1EAg=="
+      "data": "q0kcKLfr+z8BhMYSgL3rv/ZMSudYmTO/A/9E4Z698nPMD4QBynuy1VpG09slSMbIqWPc9nnJY+rWN+UyejazCQ=="
     },
     "keyId": 1
   },
-  "registrationId": 98,
-  "advSecretKey": "Hv/dGn6ADroXg3weDJdJnkdCxE7YkEdQWNvKBSl25VU=",
+  "registrationId": 34,
+  "advSecretKey": "4Rcaqxff6we3UZKzv9dO6iIDwl1wOiLPsGuqB2Q5zCo=",
   "processedHistoryMessages": [],
   "nextPreKeyId": 1,
   "firstUnuploadedPreKeyId": 1,
